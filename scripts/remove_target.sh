@@ -1,8 +1,6 @@
 #!/bin/bash
+. $(dirname $0)/PATHS.inc.sh
 
-scripts=$(dirname $0)
-ROOT=$(cd ${scripts}/../.. && pwd)
-
-cd ${ROOT}/base
-git worktree remove --force ../target
-git branch -D target
+cd ${BASE}
+git worktree remove --force ${TARGET}
+git branch -D ${TARGET_BRANCH_NAME}

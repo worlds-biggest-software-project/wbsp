@@ -1,7 +1,5 @@
 #!/bin/bash
-
-scripts=$(dirname $0)
-ROOT=$(cd ${scripts}/../.. && pwd)
+. $(dirname $0)/PATHS.inc.sh
 
 cd ${ROOT}/base
 git worktree remove --force ../verify

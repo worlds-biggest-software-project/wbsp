@@ -9,7 +9,7 @@ export const RULES: Rule[] = [
     name: 'wbsp-override',
     tag: '@wbsp-override',
     handler(file, rule, ctx) {
-      const dest = path.join(ctx.layersDir, 'overrides', file.path)
+      const dest = path.join(ctx.layerDir, 'overrides', file.path)
       try {
         fs.mkdirSync(path.dirname(dest), { recursive: true })
         fs.copyFileSync(file.absPath, dest)

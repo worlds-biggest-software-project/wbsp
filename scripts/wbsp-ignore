@@ -1,0 +1,16 @@
+# wbsp default ignore patterns
+# Directory names (excluded at any depth)
+**/node_modules/
+**/prisma/
+**/.next/
+**/.claude/
+**/.git
+**/.specify/
+**/specs/
+**/.skills/
+**/package-lock.json
+**/yarn.lock
+**/pnpm-lock.yaml
+
+# Filenames (excluded at any location)
+**/CLAUDE.md

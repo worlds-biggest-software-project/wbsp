@@ -8,7 +8,7 @@ export interface ChangedFile {
 
 export interface ActionContext {
   targetDir: string
-  layersDir: string
+  layerDir: string
   baseDir?: string
 }
 
@@ -27,6 +27,6 @@ export interface AnalysisResult {
 
 export interface CLIOptions {
   targetDir: string
-  layersDir: string
+  layerDir: string
   baseDir?: string
 }
