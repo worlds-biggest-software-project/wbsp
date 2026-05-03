@@ -1,0 +1,13 @@
+{
+  "name": "wbsp-check-changes",
+  "version": "0.1.0",
+  "description": "CLI tool to analyze changed files in a git repository and classify them by rule",
+  "scripts": {
+    "check": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^25.6.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.0.0"
+  }
+}
